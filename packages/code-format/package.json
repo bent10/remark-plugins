@@ -45,7 +45,7 @@
   },
   "dependencies": {
     "attributes-parser": "^2.2.3",
-    "unist-util-select": "^5.1.0"
+    "unist-util-select": "^6.0.0"
   },
   "peerDependencies": {
     "prettier": ">=3.0.0"
